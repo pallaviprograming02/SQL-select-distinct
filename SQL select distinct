@@ -1,0 +1,9 @@
+The SQL SELECT DISTINCT Statement
+The SELECT DISTINCT statement is used to return only distinct (unique) values.
+
+In a table, a column may contains many duplicate values - and sometimes you only want to list the distinct values.
+
+ExampleGet your own SQL Server
+Select all the distinct (unique) countries from the "Customers" table:
+
+SELECT DISTINCT Country FROM Customers;
